@@ -1,0 +1,13 @@
+name: Advanced-administration-handbook
+id: ari:cloud:compass:a5fd7e86-1037-4957-88e1-656b1179d617:component/30307f94-33fc-4613-b40d-651fee166c5e/fc58de8c-abd0-4cc6-aeae-eea98d0db8ff
+description: WordPress Advanced Administration Handbook. This handbook will have the most technical, general, documentation about WordPress.
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
